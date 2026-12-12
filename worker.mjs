@@ -30,8 +30,7 @@ async function scanApi(request,bucket,id,url){
   let p=await (await bucket.get(key))?.json();
   if(request.method==="GET")return reply(p||null);
   if(request.method!=="POST"||request.headers.get("Origin")!==url.origin)return reply({error:"Requête refusée."},403);
-  const data=await request.json().catch(()=>null);
-  if(!data || typeof data.action!=="string")return reply({error:"Action de scan invalide."},400);
+  const data=await request.json();
   if(data.action==="create"){
     const {name,price,qty}=data;
     if(typeof name!=="string"||!name.trim()||name.length>100||!Number.isSafeInteger(price)||price<1||price>99999999||!Number.isSafeInteger(qty)||qty<0||qty>999999)return reply({error:"Vérifiez le prix et le stock."},400);

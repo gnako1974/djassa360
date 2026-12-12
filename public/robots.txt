@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /compte
+Disallow: /inscription
+Disallow: /connexion
+Disallow: /creer-un-compte
+Disallow: /catalogue
+Disallow: /caisse
+Disallow: /tresorerie
+Disallow: /paiement
+Disallow: /callback
+Disallow: /espace.html
+
+Sitemap: https://www.djassa360.com/sitemap.xml

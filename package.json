@@ -1,0 +1,1 @@
+{"name":"djassa360","version":"20.1.0","private":true,"type":"module","engines":{"node":"24.x"},"scripts":{"start":"node server.js","test":"node --test test/*.test.js"},"dependencies":{"express":"5.3.0","express-rate-limit":"8.7.6","mysql2":"3.26.6"}}
